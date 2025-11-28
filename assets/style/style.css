@@ -1,0 +1,800 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@500&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+.contains {
+    width: 100%;
+    height: 100vh;
+}
+
+.them {
+    width: 100%;
+    height: auto;
+    background: url(../img/banner-bg-1.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+/* -----nav bar------ */
+
+.nav-bar {
+    width: 100%;
+}
+
+.logo {
+    width: 160px;
+    height: 100px;
+}
+
+.logo img {
+    width: 100%;
+    height: 50px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.nav-items {
+    list-style: none;
+}
+
+.nav-item {
+    padding: 20px;
+}
+
+.nav-item a {
+    position: relative;
+    text-decoration: none;
+    color: #000;
+    font-family: 'Open Sans', sans-serif;
+}
+
+.nav-item a:hover {
+    color: #ff7300;
+}
+
+.nav-item .active {
+    color: #ff7300;
+    border-bottom: 2px solid #ff7300;
+}
+
+.nav-item a:after {
+    content: " ";
+    position: absolute;
+    background: #ff7300;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -2px;
+    transition: 0.6s;
+}
+
+.nav-item a:hover::after {
+    width: 100%;
+}
+
+
+
+.chat,
+.chat-2 {
+    width: 130px;
+    height: 40px;
+    border: 2px solid #ff7300;
+    font-family: 'Open Sans', sans-serif;
+    margin-top: 10px;
+    margin-left: 20px;
+
+}
+
+.chat:hover {
+    background-color: #ff7300;
+    color: white;
+}
+
+.chat-2:hover {
+    background-color: #ff7300;
+    color: #fff;
+}
+
+.toggle_btn {
+    margin-top: 10px;
+    font-size: 30px;
+    cursor: pointer;
+    display: none;
+}
+
+.dropdown_menu {
+    display: none;
+    height: 0;
+    position: absolute;
+    top: 60px;
+    right: 2rem;
+    width: 310px;
+    background: rgba(253, 253, 253, 0.973);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: hight 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.open {
+    height: 310px;
+}
+
+.dropdown_menu li {
+    padding: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dropdown_menu .chat-2 {
+    width: 100%;
+}
+
+/* -----mid----- */
+
+.mid .profile .profile-1{
+    width: 65%;
+    margin-top: 100px;
+    -webkit-mask-image: url(../img/JFD-Profile-mask-1-1.png);
+    -webkit-mask-position: center; 
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+}
+.into-1,
+.into-2,
+.into-3,
+.into-5 {
+    margin-left: 25px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.into-1 {
+    color: #ff7300;
+    font-size: 30px;
+}
+.into-2 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    letter-spacing: 8px;
+}
+
+.into-3,
+.into-4 {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 19px;
+}
+
+.into-4 {
+    color: #17e465;
+}
+
+.into-5 {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    color: #6F6B80;
+    margin-top: 20px;
+}
+
+
+.about-btn {
+    width: 150px;
+    padding: 10px;
+    border: 2px solid #ff7300;
+    background-color: #ff7300;
+    color: #fff;
+    margin-left: 25px;
+    font-family: 'Open Sans', sans-serif;
+    margin-top: 20px;
+    padding-right: 0;
+}
+
+.about-btn:hover {
+    background: none;
+    color: #000000;
+}
+
+.mid .icons {
+    list-style: none;
+
+}
+
+.mid .icons .icon {
+    padding-right: 20px;
+    margin-top: 28px;
+
+}
+
+.mid .icons .icon a {
+    text-decoration: none;
+    color: #000;
+}
+
+.html,
+.css,
+.js,
+.boostrap {
+    width: 50px;
+    transition: anime 2.5s infinite ease-in-out alternate;
+    -webkit-animation: anime 2.5s infinite ease-in-out alternate;
+}
+
+.html {
+    position: absolute;
+    top: 10%;
+    left: 40%;
+}
+
+.css {
+    position: absolute;
+    top: 40%;
+    left: 20%;
+}
+
+.js {
+    position: absolute;
+    top: 40%;
+    left: 70%;
+}
+
+.boostrap {
+    position: absolute;
+    top: 70%;
+    left: 30%;
+}
+
+.html img {
+    width: 100%;
+}
+
+.css img {
+    width: 100%;
+}
+
+.js img {
+    width: 100%;
+}
+
+.boostrap img {
+    width: 100%;
+}
+
+.mouse_icon {
+    position: absolute;
+    top: 90%;
+    left: 50%;
+}
+
+/* ------cards-------- */
+
+.cards {
+    overflow: hidden;
+    margin-top: 6rem;
+    padding-bottom: 3rem;
+}
+
+.card {
+    width: 100%;
+    margin-top: 5rem;
+    background: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 8px 32px 0 rgba(121, 123, 155, 0.37);
+    backdrop-filter: blur(9.5px);
+    -webkit-backdrop-filter: blur(9.5px);
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+}
+
+.card:hover {
+    box-shadow: -5px -4px 10px 0px rgba(231, 121, 12, 0.2),
+        5px 4px 10px 0px rgba(231, 121, 12, 0.2);
+    border: 1px solid #ff7300;
+}
+
+.card .html_logo {
+    width: 148px;
+    margin-top: 5px;
+}
+
+.cards .css_logo,
+.js_logo,
+.bootstarp_logo {
+    width: 140px;
+
+}
+
+.card-header,
+.card-text {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.card-header {
+    background: none;
+    border-bottom: none;
+    color: #000;
+}
+
+.cards .icon img {
+    transition: 2s;
+}
+
+.cards .card:hover img {
+    transform: rotateY(360deg);
+}
+
+/* ------hair------- */
+
+.hair {
+    margin-top: 200px;
+}
+
+.hair .hair-about {
+    width: 90%;
+    margin-top: 0;
+    -webkit-mask-image: url(../img/JFD-Profile-mask-2-1-1.png);
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+}
+
+.hair h4 {
+    font-family: 'Open Sans', sans-serif;
+    color: #ff7300;
+}
+
+.hair h2 {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 35px;
+}
+
+.hair p {
+    font-family: 'Open Sans', sans-serif;
+    color: #6F6B80;
+    line-height: 30px;
+    margin-top: 20px;
+}
+
+.hair-btn {
+    width: 150px;
+    padding: 10px;
+    border: 2px solid #ff7300;
+    background-color: #ff7300;
+    color: #fff;
+    font-family: 'Open Sans', sans-serif;
+    margin-top: 20px;
+}
+
+.hair-btn:hover {
+    background: none;
+}
+
+.suc-hair,
+.pro-hair {
+    width: 200px;
+    height: 80px;
+    backdrop-filter: blur(5px);
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 29px;
+    box-shadow: 35px 35px 68px 0px rgba(145, 192, 255, 0.5), inset -0px -0px 16px 0px rgba(145, 192, 255, 0.6), inset 0px 11px 28px 0px rgb(255, 255, 255);
+}
+
+.suc-hair h2 {
+    color: #17e465;
+    font-size: 45px;
+}
+
+.pro-hair h2 {
+    color: #6E50F0;
+}
+
+.suc-hair {
+    position: absolute;
+    top: 25%;
+    left: 0;
+}
+
+.pro-hair {
+    position: absolute;
+    top: 80%;
+    right: 10%;
+}
+
+.deg-1 {
+    width: 25%;
+    position: absolute;
+    top: 90%;
+    right: 1%;
+}
+
+
+/* .......portfolio........ */
+
+#portfolio {
+    font-family: 'Open Sans', sans-serif;
+}
+
+#portfolio .por-item {
+    width: 15%;
+    position: absolute;
+    top: 4%;
+}
+
+.por-1 {
+    margin-top: 120px;
+    font-size: 22px;
+    color: #ff7300;
+}
+
+.por-2,
+.con-2 {
+    color: #000;
+    font-size: 38px;
+}
+
+.por-3,
+.con-3 {
+    font-size: 16px;
+    line-height: 30px;
+    color: #6F6B80;
+}
+
+#portfolio .nav-link {
+    background: none;
+
+}
+
+.por-img-1,
+.por-img-2,
+.por-img-3,
+.por-img-4,
+.por-img-5,
+.por-img-6,
+.por-img-7 {
+    width: 100%;
+}
+
+.por-img-1 img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.por-img-2 img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.por-img-3 img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.por-img-4 img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.por-img-5 img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.por-img-6 img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.por-img-7 img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.portfolio-nav .nav-link {
+    color: #000;
+}
+
+.portfolio .nav-item .active {
+    color: #ff7300;
+    border-radius: 0;
+}
+
+
+/*...... skills ...... */
+#skills {
+    width: 100%;
+    overflow: hidden;
+    font-family: 'Open Sans', sans-serif;
+    margin-top: 120px;
+}
+
+#skills h4 {
+    font-size: 22px;
+    color: #ff7300;
+}
+
+#skills h2 {
+    font-size: 38px;
+    line-height: 50px;
+}
+
+#skills p {
+    font-size: 16px;
+    line-height: 30px;
+    color: #6F6B80;
+    margin-top: 20px;
+    padding-right: 25px;
+}
+
+.progress-list {
+    width: 80%;
+}
+
+.progress-list .progress {
+    height: 10px;
+    width: 100%;
+}
+
+.progress-list .percen {
+    color: #ff7300;
+}
+
+.progress .progress-bar {
+    animation: animate-positive 2s;
+}
+.skill-picture{
+    width: 95%;
+    -webkit-mask-image: url(../img/JFD-Profile-mask-3-1-1.png);
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+}
+
+/* .........contact........ */
+#contact {
+    font-family: 'Open Sans', sans-serif;
+}
+
+.contact-item-1 {
+    width: 15%;
+    position: absolute;
+    top: 20%;
+}
+
+.contact-item-2 {
+    width: 30%;
+    position: absolute;
+    right: 0;
+}
+
+.con-1 {
+    margin-top: 180px;
+    font-size: 22px;
+    color: #ff7300;
+}
+
+.contact-icon-location {
+    width: 88px;
+    height: 90px;
+    border: 1px solid #fedfd7;
+    background-color: #fedfd7;
+}
+
+.contact-icon-location i {
+    color: #ff7300;
+}
+
+.contact-icon-email {
+    width: 88px;
+    height: 90px;
+    border: 1px solid #ddf5e6;
+    background-color: #ddf5e6;
+}
+
+.contact-icon-email i {
+    color: #00cf4f;
+}
+
+.contact-icon-phone {
+    width: 88px;
+    height: 90px;
+    border: 1px solid #ece8fd;
+    background-color: #ece8fd;
+}
+
+.contact-icon-phone i {
+    color: #8067F0;
+}
+
+.contact-text span {
+    font-size: 30px;
+    color: #000;
+}
+
+#contact input {
+    font-size: 16px;
+    padding: 15px;
+    background-color: #FAFAFA;
+}
+
+.form {
+    margin-top: 120px;
+}
+
+#contact textarea {
+    min-height: 100px;
+    max-height: 100px;
+    background-color: #FAFAFA;
+}
+
+.contact-btn {
+    width: 150px;
+    padding: 10px;
+    border: 2px solid #ff7300;
+    background-color: #ff7300;
+    color: #fff;
+    font-family: 'Open Sans', sans-serif;
+    margin-top: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-btn:hover {
+    background: none;
+    color: #000;
+}
+
+.contact-item-3 {
+    width: 20%;
+    position: absolute;
+    top: 70%;
+    right: -5%;
+}
+
+/* -----footer---- */
+
+.footer {
+    height: 80px;
+    background: #f2f5fb;
+}
+
+.footer p {
+    font-size: 16px;
+    font-family: 'Open Sans', sans-serif;
+    color: #333333;
+}
+
+@-webkit-keyframes animate-positive {
+    0% {
+        width: 0;
+
+    }
+}
+
+@keyframes anime {
+    100% {
+        transform: translateY(10px);
+    }
+}
+
+@media(max-width: 992px) {
+
+    .nav-items,
+    .nav-item {
+        display: none;
+    }
+
+    .chat {
+        position: absolute;
+        right: 8rem;
+        top: 5%;
+    }
+
+    .chat-2 {
+        display: none;
+    }
+
+    .toggle_btn {
+        display: block;
+        position: absolute;
+        left: 90%;
+        top: 2px;
+    }
+
+    .dropdown_menu {
+        display: block;
+        overflow: hidden;
+        z-index: 1;
+    }
+
+    .into-4 {
+        margin-left: 25px;
+    }
+
+    .icons {
+        margin-left: 20px;
+    }
+
+    .about-btn {
+        margin-bottom: 30px;
+    }
+
+    .nav-pills li {
+        display: unset;
+        padding: 0;
+    }
+}
+
+@media(max-width:760px) {
+    .into-4 {
+        margin-left: 0;
+    }
+
+    .chat {
+        display: none;
+    }
+
+    .chat-2 {
+        display: block;
+    }
+
+    .card {
+        border: 1px solid rgba(0, 0, 0, 0.125);
+    }
+
+    .mouse_icon {
+        display: none;
+    }
+
+    .about-btn {
+        margin-bottom: 0;
+    }
+
+    .contact-item-1 {
+        top: 10%;
+    }
+
+    .contact-item-3 {
+        top: 89%;
+    }
+
+    .form {
+        margin-top: 0;
+    }
+
+    .por-img-3,
+    .por-img-5,
+    .por-img-7 {
+        margin-top: 30px;
+    }
+}
+
+@media(max-width: 518px) {
+    .dropdown_menu {
+        left: 2rem;
+        width: unset;
+    }
+
+    .into-4 {
+        margin-left: 25px;
+    }
+}
+
+@media(max-width: 383px) {
+    .profile-text {
+        padding-left: 25px;
+    }
+
+    .into-1,
+    .into-2,
+    .into-3,
+    .into-4,
+    .into-5,
+    .about-btn,
+    .icons {
+        margin-left: 0;
+
+    }
+}
